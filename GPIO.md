@@ -1,0 +1,20 @@
+## 1. Supported modes
+This node supports two modes:
+- ***Digital Output***, true/false output
+- ***Digital Input***, true/false input
+## 2. Setup
+
+## 3. Run
+You can run this node by typing:<br>
+`rosrun upboard_ros gpio_node`<br>
+## 4. Tests
+### Check digital outputs
+To turn **on pin 22**:<br>
+`rostopic pub /upboard/gpio/write upboard_ros/ListGpio "{header: auto, gpio:[{pin: 22, value: 1}]}" --once`<br>
+To turn **off pin 22**:<br>
+`rostopic pub /upboard/gpio/write upboard_ros/ListGpio "{header: auto, gpio:[{pin: 22, value: 0}]}" --once`<br>
+### Check digital inputs
+`rostopic echo /upboard_ros/gpio/read`
+## 5. Note
+Used GPIO are set to 0 when gpio_node is killed.<br>
+Max voltage for digital input is 3.3 volts.
