@@ -9,7 +9,7 @@ upboard_ros:
   DigitalOut: [<pin>,<pin>,...]
   DigitalIn: [<pin>,<pin>,...]
 ```
-<pin> is a number from 1 to 40 according with your board pinout.<br>
+`<pin>` is a number from 1 to 40 according with your board pinout.<br>
 You can find an example file used for tests in config folder.
 
 ## 3. Run
