@@ -3,6 +3,14 @@ This node supports two modes:
 - ***Digital Output***, true/false output
 - ***Digital Input***, true/false input
 ## 2. Setup
+You can configure pins by copying and editing following lines in a .yaml file.
+```
+upboard_ros:
+  DigitalOut: [<pin>,<pin>,...]
+  DigitalIn: [<pin>,<pin>,...]
+```
+<pin> is a number from 1 to 40 according with your board pinout.<br>
+You can find an example file used for tests in config folder.
 
 ## 3. Run
 You can run this node by typing:<br>
