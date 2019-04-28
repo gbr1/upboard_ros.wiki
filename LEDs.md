@@ -2,6 +2,8 @@ On UP board and UP2 there are some **leds**.<br>
 You have 3 leds for UP board (_green, yellow, red_) and 4 for UP2 (_blue, yellow, green, red_).<br>
 _Please refer [UP website](https://wiki.up-community.org)_ to learn more about your board.
 
+# 1. 
+# 2.
 
 ## Manual test:
 1. Open a terminal:<br>
