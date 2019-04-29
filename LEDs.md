@@ -1,9 +1,17 @@
 On UP board and UP2 there are some **leds**.<br>
 You have 3 leds for UP board (_green, yellow, red_) and 4 for UP2 (_blue, yellow, green, red_).<br>
-_Please refer [UP website](https://wiki.up-community.org)_ to learn more about your board.
+_Please refer [UP website](https://wiki.up-community.org)_ to learn more about your board.<br>
+In the image you can find leds mounted on UP Squared.<br>
 
-# 1. 
-# 2.
+---
+insert image
+---
+
+## 1. Node specifications
+### Topics:
+- **Subcribed:**
+    `/upboard_ros/leds` ([upboard_ros/Leds]()), list of leds commands
+
 
 ## Manual test:
 1. Open a terminal:<br>
