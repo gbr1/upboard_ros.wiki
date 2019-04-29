@@ -3,7 +3,7 @@
 This node supports two modes:
 - ***Digital Output***, true/false output
 - ***Digital Input***, true/false input
-### Topic
+### Topics
 - **Subscribed**:<br>
     `/upboard_ros/gpio/write` ([upboard_ros/gpio]()), list of digital out commands
 - **Published**:<br>
