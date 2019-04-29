@@ -9,11 +9,19 @@ insert image
 
 ## 1. Node specifications
 ### Topics:
-- **Subcribed:**
+- **Subcribed:**<br>
     `/upboard_ros/leds` ([upboard_ros/Leds]()), list of leds commands
 
+## 2. Run
+You can run this node by typing:<br>
+`rosrun upboard_ros led_node`<br>
 
-## Manual test:
+## 3. Tests
+### Easy test
+To launch a test sequence for your leds just use:<br>
+`roslaunch upboard_ros led_test.launch`
+
+### Manual test:
 1. Open a terminal:<br>
 `roscore`
 2. In a new terminal:<br>
