@@ -5,7 +5,7 @@ _Please refer [UP website](https://wiki.up-community.org)_ to learn more about y
 ## 1. Node specifications
 ### Topics:
 - **Subcribed:**<br>
-    `/upboard_ros/leds` ([upboard_ros/Leds]()), list of leds commands
+    `/upboard_ros/leds` ([upboard_ros/Leds](https://github.com/gbr1/upboard_ros/wiki/msg:-Leds)), list of leds commands
 
 ## 2. Run
 You can run this node by typing:<br>
