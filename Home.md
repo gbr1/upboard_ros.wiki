@@ -8,6 +8,8 @@ Using this node your project should be easier to develop.<br>
 
 ## Wiki index
 - Setup
+    - [Requirements]()
+    - [How setup this package]()
 - Nodes
     - [Leds](https://github.com/gbr1/upboard_ros/wiki/LEDs)
     - [Gpio](https://github.com/gbr1/upboard_ros/wiki/GPIO)
