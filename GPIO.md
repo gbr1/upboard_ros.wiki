@@ -5,9 +5,9 @@ This node supports two modes:
 - ***Digital Input***, true/false input
 ### Topic
 - **Subscribed**:<br>
-    `upboard_ros/gpio/write` ([upboard_ros/gpio]()), list of digital out commands
+    `/upboard_ros/gpio/write` ([upboard_ros/gpio]()), list of digital out commands
 - **Published**:<br>
-    `upboard_ros/gpio/read` ([upboard_ros/gpio]()), list of digital in readings
+    `/upboard_ros/gpio/read` ([upboard_ros/gpio]()), list of digital in readings
 ### Parameters
 - `frequency` ([float](), _default: 100_), set in **Hz** reading updates
 - `frame_id` ([String](), _default: "base_link"_), set frame_id
