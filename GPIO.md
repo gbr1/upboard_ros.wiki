@@ -1,7 +1,16 @@
-## 1. Supported modes
+## 1. Node specifications
+### Modes
 This node supports two modes:
 - ***Digital Output***, true/false output
 - ***Digital Input***, true/false input
+### Topic
+- **Subscribed**:<br>
+    `upboard_ros/gpio/write` ([upboard_ros/gpio]()), list of digital out commands
+- **Published**:<br>
+    `upboard_ros/gpio/read` ([upboard_ros/gpio]()), list of digital in readings
+### Parameters
+- `frequency` ([float](), _default: 100_), set in **Hz** reading updates
+- `frame_id` ([String](), _default: "base_link"_), set frame_id
 ## 2. Setup
 You can configure pins by copying and editing following lines in a .yaml file.
 ```
@@ -10,7 +19,7 @@ upboard_ros:
   DigitalIn: [<pin>,<pin>,...]
 ```
 `<pin>` is a number from 1 to 40 according with your board pinout.<br>
-You can find an example file used for tests in config folder.
+You can find an example file used for tests in [config]() folder.
 
 ## 3. Run
 You can run this node by typing:<br>
