@@ -10,8 +10,8 @@ Using this node your project should be easier to develop.<br>
 ## Wiki index
 - Setup
 - Nodes
-    - [Leds]()
-    - [Gpio]()
+    - [Leds](https://github.com/gbr1/upboard_ros/wiki/LEDs)
+    - [Gpio](https://github.com/gbr1/upboard_ros/wiki/GPIO)
 - Messages
     - [Led](https://github.com/gbr1/upboard_ros/wiki/msg:-Led)
     - [Leds](https://github.com/gbr1/upboard_ros/wiki/msg:-Leds)
