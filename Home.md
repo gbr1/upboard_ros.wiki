@@ -8,7 +8,7 @@ Using this node your project should be easier to develop.<br>
 
 ## Wiki index
 - Setup
-    - [Requirements]()
+    - [Requirements](https://github.com/gbr1/upboard_ros/wiki/setup:-requirements)
     - [How setup this package](https://github.com/gbr1/upboard_ros/wiki/setup:-install-upbaord_ros-package)
 - Nodes
     - [Leds](https://github.com/gbr1/upboard_ros/wiki/LEDs)
