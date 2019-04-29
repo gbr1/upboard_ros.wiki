@@ -18,3 +18,5 @@ Using this node your project should be easier to develop.<br>
     - [Leds](https://github.com/gbr1/upboard_ros/wiki/msg:-Leds)
     - [Gpio](https://github.com/gbr1/upboard_ros/wiki/msg:-Gpio)
     - [ListGpio](https://github.com/gbr1/upboard_ros/wiki/msg:-ListGpio)
+- Launch
+    - [Launch files](https://github.com/gbr1/upboard_ros/wiki/launch-files)
