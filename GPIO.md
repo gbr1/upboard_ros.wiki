@@ -1,3 +1,6 @@
+On your UP there is a 2x40 header like Raspberry Pi one.  That pins are managed by this node.<br>
+_Please refer [UP website](https://wiki.up-community.org)_ to learn more about your board.<br>
+
 ## 1. Node specifications
 ### Modes
 This node supports two modes:
