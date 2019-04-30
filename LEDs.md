@@ -30,3 +30,5 @@ to turn on blue led:<br>
 `rostopic pub /upboard/leds upboard_ros/Leds "{header: auto, leds:[{led: 1, value: 1}]}" --once `<br>
 to turn off blue led:<br>
 `rostopic pub /upboard/leds upboard_ros/Leds "{header: auto, leds:[{led: 1, value: 0}]}" --once `<br>
+## 4. Notes
+When led_node is killed all leds are turned off.<br><br>
