@@ -14,7 +14,11 @@ You can run this node by typing:<br>
 ## 3. Tests
 ### Easy test
 To launch a test sequence for your leds just use:<br>
-`roslaunch upboard_ros led_test.launch`
+`roslaunch upboard_ros led_test.launch`<br>
+<br>
+You will see a sequence:<br>
+![https://www.youtube.com/watch?v=SyPCCiDiLIw](https://user-images.githubusercontent.com/9216366/56963016-390da380-6b58-11e9-99fb-32cefb355f6b.gif)<br><br>
+
 
 ### Manual test:
 1. Open a terminal:<br>
