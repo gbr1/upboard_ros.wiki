@@ -35,6 +35,16 @@ To turn **off pin 22**:<br>
 `rostopic pub /upboard/gpio/write upboard_ros/ListGpio "{header: auto, gpio:[{pin: 22, value: 0}]}" --once`<br>
 ### Check digital inputs
 `rostopic echo /upboard_ros/gpio/read`
+
+### Sample launch
+Reproduce following connections:<br>
+![gpio schematic]()
+<br>
+Then in terminal type:<br>
+`roslaunch upboard_ros gpio_test.launch`<br><br>
+Press button to change blink period.<br>
+![https://www.youtube.com/watch?v=aepSXab6H2M](https://user-images.githubusercontent.com/9216366/56962507-06af7680-6b57-11e9-85b3-15c1774bee03.gif)<br>
+
 ## 5. Note
 Used GPIO are set to 0 when gpio_node is killed.<br>
 Max voltage for digital input is 3.3 volts.
