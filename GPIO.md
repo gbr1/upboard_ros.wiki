@@ -38,7 +38,7 @@ To turn **off pin 22**:<br>
 
 ### Sample launch
 Reproduce following connections:<br>
-![gpio schematic]()
+![gpio schematic](https://user-images.githubusercontent.com/9216366/56963956-7bd07b00-6b5a-11e9-9035-89869120a68e.jpeg)
 <br>
 Then in terminal type:<br>
 `roslaunch upboard_ros gpio_test.launch`<br><br>
